@@ -1,10 +1,20 @@
 import React from 'react';
 
 const history = [
-  { year: "2021", tag: "Foundations", title: "Computer Science Fundamentals", desc: "Mastering data structures, algorithms, and core principles of computation." },
-  { year: "2022", tag: "Systems Focus", title: "Backend & Systems Engineering", desc: "Transitioned into high-performance computing. Developed open-source CLI modules." },
-  { year: "2023", tag: "Full Stack Fusion", title: "End-to-End Product Design", desc: "Integrated frontend aesthetics with backend systems architecture focusing on UX precision." },
-  { year: "CURRENT", tag: "Industry Ready", title: "Internship-Ready Capabilities", desc: "Optimizing code matrices for collaboration, workflows, CI/CD pipelines, and production code." }
+  { year: "Foundations",
+    tag: "Nerdyeye Institute",
+    title: "Full-Stack development Training",
+    desc: "Transitioned into software development through Full-Stack training at Nerdyeye, mastering core web architecture, databases, and end-to-end application logic."
+  },
+  { year: "Self-Driven Growth",
+    tag: "Continuous Learning",
+    title: "Modern Frontend, Mobile & Systems",
+    desc: "Expanded my toolkit through self-directed learning and real-world projects—building native mobile apps in React Native, AI workflows in Python/FastAPI, and CLI tools in Go."
+  },
+  { year: "CURRENT",
+    tag: "Learn2Earn Fellowship",
+    title: "Software Engineer & Product Builder",
+    desc: "Optimizing code matrices for collaboration, workflows, CI/CD pipelines, and production code." }
 ];
 
 export default function About() {
@@ -14,9 +24,11 @@ export default function About() {
         <div className="text-xs font-mono uppercase tracking-widest text-accentCyan">About Me</div>
         <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">Precision in Logic.<br/>Structure in Design.</h2>
         <p className="text-textMuted text-xs sm:text-sm leading-relaxed">
-          I am a software developer obsessed with the structural integrity of digital systems. My approach merges frontend UI polish with rigorous system logic.
+          From studying Mechanical Engineering to building software, my path has always been driven by curiosity and a desire to understand how things work under the hood. After earning my Ordinary National Diploma, I pivoted into tech with a Full-Stack Development program at Nerdyeye—and I've spent every day since sharpening my craft through self-paced learning and hands-on building.
         </p>
-
+        <p className="text-textMuted text-xs sm:text-sm leading-relaxed">
+          Today, I focus on creating responsive web and mobile experiences with React and React Native, backed by reliable APIs and CLI tools in Python and Go — applying the same structured, problem-solving discipline from my engineering background to every line of code.
+        </p>
       
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/5 border border-white/5 font-mono text-xs mt-6">
           <div className="bg-bgDark p-3 sm:p-4">
