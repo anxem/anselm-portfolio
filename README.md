@@ -1,8 +1,3 @@
-Below is a clean, comprehensive `README.md` tailored specifically to your portfolio architecture, tech stack (React, Vite, Tailwind CSS v4, Lucide React), projects, and local Ubuntu development workflow.
-
-Copy and save this directly as `README.md` in the root of your `anselm-portfolio` repository:
-
-```markdown
 # Anselm Obilor — Developer Portfolio
 
 A modern, high-performance, developer-centric portfolio website engineered with **React**, **Vite**, and **Tailwind CSS v4**. Designed with a dark-slate and cyan terminal aesthetic, modular feature architecture, and responsive layouts across mobile, tablet, and desktop viewports.
@@ -156,7 +151,5 @@ npm run preview
 ## 📄 License
 
 This project is open source and available under the [MIT License](https://www.google.com/search?q=LICENSE).
-
-```
 
 ```
